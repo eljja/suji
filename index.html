@@ -4,10 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>수지침 · 경혈 · 지압 인체 아틀라스 이동 중...</title>
-  <link rel="canonical" href="https://eljja.github.io/acupuncture/" />
-  <meta http-equiv="refresh" content="0; url=https://eljja.github.io/acupuncture/" />
+  <link rel="canonical" href="https://eljja.github.io/acupuncture/?lang=ko" />
+  <meta http-equiv="refresh" content="0; url=https://eljja.github.io/acupuncture/?lang=ko" />
   <script>
-    window.location.replace("https://eljja.github.io/acupuncture/" + window.location.search + window.location.hash);
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      if (!params.has("lang")) {
+        params.set("lang", "ko");
+      }
+      var target = "https://eljja.github.io/acupuncture/?" + params.toString() + window.location.hash;
+      window.location.replace(target);
+    })();
   </script>
   <style>
     body {
@@ -37,7 +44,7 @@
   <main>
     <h1>수지침 · 경혈 · 지압 인체 아틀라스로 이동 중...</h1>
     <p>자동으로 이동하지 않으면 아래 버튼을 눌러주세요.</p>
-    <a href="https://eljja.github.io/acupuncture/">아틀라스 바로 열기 →</a>
+    <a href="https://eljja.github.io/acupuncture/?lang=ko">한국어 아틀라스 바로 열기 →</a>
   </main>
 </body>
 </html>
